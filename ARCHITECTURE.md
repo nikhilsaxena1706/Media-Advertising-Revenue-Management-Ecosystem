@@ -1360,7 +1360,117 @@ flowchart TB
 
 ## 12. GEN21 – Integrated Media Asset, Content Rights, Broadcast Scheduling & Playout Workflow
 
+
 ```mermaid
 flowchart TB
-...
+
+    subgraph MAM["1. GEN21 MAM – Media Asset Management"]
+        A1["Media Ingestion"]
+        A2["Media Storage & Asset Repository"]
+        A3["Metadata Management"]
+        A4["Technical Quality Check"]
+        A5["Content Preview"]
+        A1 --> A2 --> A3 --> A4 --> A5
+    end
+
+    subgraph CMS["2. GEN21 CMS – Content & Rights Management"]
+        B1["Content Master & Programme Master"]
+        B2["Programme, Episode, Movie & Sports Content"]
+        B3["Content Rights & Licensing"]
+        B4["Contract, Territory & Validity Management"]
+        B5["Content Cost, Amortisation & Payment Details"]
+        B6["MAM Metadata Synchronisation"]
+        B7["Media Preview from MAM"]
+        B8["Content Availability & Rights Validation"]
+        B1 --> B2
+        B2 --> B3 --> B4 --> B5
+        B6 --> B7 --> B8
+    end
+
+    A3 -->|"Metadata Integration"| B6
+    A5 -->|"Media Preview Integration"| B7
+    B2 --> B8
+
+    subgraph BMS["3. GEN21 BMS – Broadcast Management System"]
+        C1["Programme & Episode Scheduling"]
+        C2["Advertisement Scheduling"]
+        C3["Promo Scheduling"]
+        C4["Trailer & Filler Scheduling"]
+        C5["Deal / Combo Deal & Ad Spot Allocation"]
+        C6["Content Metadata & Preview"]
+        C7["Media Availability Check"]
+        C8["Technical Quality & Readiness Check"]
+        C9["Rights & Scheduling Validation"]
+        C10{"All Validation Checks Passed?"}
+        C11["Scheduling Exception / Pending Media Queue"]
+        C12["Playlist Preparation"]
+        C13["Playlist Finalisation & Approval"]
+
+        C1 --> C6
+        C2 --> C5
+        C3 --> C6
+        C4 --> C6
+        C5 --> C6
+        C6 --> C7 --> C8 --> C9 --> C10
+        C10 -->|"No"| C11
+        C10 -->|"Yes"| C12 --> C13
+    end
+
+    B8 -->|"Rights & Availability Information"| C9
+    A5 -->|"Media Preview & Asset Reference"| C6
+    A4 -->|"Quality Status"| C8
+
+    subgraph AUTO["4. Broadcast Automation & Playout"]
+        D1["Finalised Playlist Handoff"]
+        D2["Automation System"]
+        D3["Broadcast Playout / Transmission"]
+        D4["Actual As-Run / Playout Logs"]
+        D1 --> D2 --> D3 --> D4
+    end
+
+    C13 --> D1
+
+    subgraph REC["5. GEN21 – Automated Reconciliation"]
+        E1["Reconciliation Trigger – Every 15 Minutes"]
+        E2["Compare Scheduled Playlist vs Actual As-Run Logs"]
+        E3{"Any Transmission Mismatch?"}
+        E4["Successful Playout Confirmation"]
+        E5["Identify Dropped / Missed Advertisements"]
+        E6["Identify Other Playout Exceptions"]
+        E7["Update Reconciliation & Proof-of-Play Records"]
+
+        E1 --> E2 --> E3
+        E3 -->|"No"| E4 --> E7
+        E3 -->|"Yes"| E5
+        E3 -->|"Yes"| E6
+    end
+
+    D4 --> E1
+
+    subgraph RECOVERY["6. GEN21 – Exception Management & Ad Recovery"]
+        F1["Dropped Ad / Exception Review"]
+        F2["Check Contract, Deal & Combo Deal Obligations"]
+        F3["Check Available Inventory & Scheduling Slots"]
+        F4{"Recovery Slot Available?"}
+        F5["Reschedule in Next Available Hour"]
+        F6["Reschedule in Next Day's Playlist"]
+        F7["Update Revised Playlist"]
+        F8["Send Revised Playlist to Automation"]
+        F9["Track Recovery & Reconciliation Status"]
+
+        F1 --> F2 --> F3 --> F4
+        F4 -->|"Yes – Immediate Slot"| F5
+        F4 -->|"No – Future Slot"| F6
+        F5 --> F7
+        F6 --> F7
+        F7 --> F8 --> F9
+    end
+
+    E5 --> F1
+    E6 --> F1
+    F9 -->|"Updated Scheduling Status"| C2
+    F8 --> D2
+    E7 -->|"Playout & Reconciliation Status"| C2
+    E7 -->|"As-Run Data"| G1["GEN21 Reports, Revenue & Ad Delivery Analytics"]
 ```
+
