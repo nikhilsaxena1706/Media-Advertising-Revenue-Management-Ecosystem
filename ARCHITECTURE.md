@@ -811,3 +811,96 @@ The solution connects radio sales, programming, traffic, broadcast operations an
 To provide radio broadcasters with an integrated enterprise platform for managing advertising sales, programme scheduling, commercial traffic, transmission, billing and revenue management.
 
 The solution improves advertising inventory utilization, operational coordination, transmission transparency and financial control across radio broadcasting operations.
+
+# 7. OTT & Streaming Platform Management System
+
+The OTT & Streaming Platform Management System provides an integrated business and operational framework for managing digital content distribution, subscriber services, subscription plans, content monetization, advertising and revenue operations.
+
+The platform enables OTT service providers, broadcasters and digital media organizations to manage their streaming business across web, mobile applications, Smart TVs and other supported connected devices.
+
+## 7.1 Content & Catalogue Management
+
+- Maintain centralized content catalogues.
+- Manage movies, TV series, programmes, episodes and documentaries.
+- Maintain content descriptions, genres, languages and metadata.
+- Manage posters, thumbnails, trailers and promotional assets.
+- Configure content availability and publishing schedules.
+- Integrate with CMS and Media Asset Management systems.
+- Maintain content rights, licensing periods and geographical restrictions.
+
+## 7.2 Subscriber Management
+
+- Maintain subscriber and customer profiles.
+- Manage user registration and account information.
+- Support subscriber authentication and access management.
+- Maintain subscription history and account status.
+- Manage subscriber profiles and supported device associations.
+- Track subscriber activity and account lifecycle.
+- Support customer service and subscriber administration workflows.
+
+## 7.3 Subscription & Plan Management
+
+- Configure subscription plans and packages.
+- Manage monthly, quarterly and annual subscription options.
+- Configure pricing, validity and renewal conditions.
+- Manage free trials, promotional offers and discounts.
+- Support subscription upgrades, downgrades and cancellations.
+- Manage subscription renewals and expiry notifications.
+- Track subscription status and payment history.
+
+## 7.4 Content Access & Distribution Management
+
+- Configure content availability across supported devices.
+- Manage content publishing and distribution schedules.
+- Define geographical and rights-based access restrictions.
+- Manage content availability by subscription plan.
+- Support integration with streaming and content delivery infrastructure.
+- Monitor content publishing and availability status.
+
+## 7.5 Advertising & Monetization Management
+
+- Support advertising-based monetization models.
+- Manage advertising campaigns and inventory.
+- Support AVOD (Advertising Video on Demand) business models.
+- Support SVOD (Subscription Video on Demand) business models.
+- Support TVOD (Transactional Video on Demand) business models.
+- Manage advertising placements and video advertising opportunities.
+- Integrate with relevant ad servers and advertising platforms.
+- Track subscription and advertising revenue.
+
+## 7.6 Payment & Transaction Management
+
+- Manage subscriber payments and transaction records.
+- Support integration with payment gateways.
+- Track successful, pending and failed transactions.
+- Manage refunds and payment adjustments.
+- Maintain subscription invoices and payment history.
+- Support payment reconciliation and financial reporting.
+
+## 7.7 Analytics & Subscriber Insights
+
+- Monitor subscriber acquisition and growth.
+- Analyse active, inactive and expired subscriptions.
+- Track content consumption and viewing behaviour.
+- Monitor popular content, programmes and genres.
+- Analyse subscription renewals and cancellations.
+- Monitor advertising performance and monetization.
+- Generate subscriber and revenue analytics.
+
+## 7.8 OTT Reports & Management Dashboards
+
+- Subscriber registration and growth reports.
+- Active and inactive subscriber reports.
+- Subscription plan and revenue reports.
+- Content consumption and viewership reports.
+- Content-wise and programme-wise performance reports.
+- Advertising revenue and campaign performance reports.
+- Payment and transaction reconciliation reports.
+- Subscriber retention and churn reports.
+- Overall OTT business performance dashboards.
+
+### OTT Business Objective
+
+To provide OTT operators and media organizations with a centralized platform for managing streaming business operations, including content catalogues, subscriber lifecycle, subscriptions, payments, advertising monetization and revenue analytics.
+
+The solution supports multiple OTT monetization models while improving subscriber management, content utilization and business performance visibility.
