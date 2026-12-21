@@ -1,0 +1,283 @@
+# 1. Content Management System (CMS)
+
+The Content Management System (CMS) manages the complete content lifecycle for broadcasters, from content acquisition and rights procurement to licensing, financial management, utilization, monetization and third-party content distribution.
+
+It provides centralized control over content ownership, contractual obligations, rights availability, content usage, financial commitments and revenue generation.
+
+## 1.1 Content Acquisition & Procurement Management
+
+Manage the acquisition of content from production houses, studios, distributors, music labels, sports organizations and other content owners.
+
+- Content acquisition and procurement
+- Producer, production house and vendor management
+- Content owner and licensor master
+- Acquisition proposal and approval workflow
+- Content category and genre classification
+- Programme, TV series, season and episode acquisition
+- Movie and film acquisition
+- Music and song acquisition
+- Sports tournament, event and match rights acquisition
+- Acquisition cost and commercial negotiation records
+- Acquisition approval and purchase documentation
+
+## 1.2 Content Master & Programme Management
+
+Maintain a centralized master database for all acquired and licensed content.
+
+- Programme master management
+- TV series and season management
+- Episode-wise content master
+- Movie and film master
+- Song and music master
+- Sports tournament and event master
+- Individual match and event details
+- Language, genre and content classification
+- Duration and technical information
+- Producer, artist, cast and contributor details
+- Content ownership and acquisition references
+- Mapping of content with associated media assets
+
+## 1.3 Content Rights & Licensing Management
+
+Manage content ownership, licensing agreements and usage entitlements across different platforms and territories.
+
+- Exclusive and non-exclusive content rights
+- 100% content ownership records
+- Television broadcast rights
+- Digital and OTT rights
+- Connected TV (CTV) rights
+- FAST TV rights
+- Social media and digital distribution rights
+- Music and song usage rights
+- Sports broadcasting and streaming rights
+- Territory-wise licensing rights
+- Language-wise licensing rights
+- Platform-specific rights
+- Rights validity and expiry management
+- Contractual usage restrictions
+- Number of permitted telecasts and runs
+- Sublicensing and third-party distribution permissions
+- Rights availability and conflict management
+- Rights expiry alerts and renewal tracking
+
+## 1.4 Contract & Agreement Management
+
+Maintain complete contractual records for acquired content and licensed rights.
+
+- Content acquisition contracts
+- Licensing agreements
+- Producer and distributor agreements
+- Movie and programme licensing contracts
+- Sports rights agreements
+- Music and song licensing contracts
+- Contract reference and agreement number
+- Contract execution and approval dates
+- Contract start and expiry dates
+- Contract value and currency
+- Territory and platform coverage
+- Contractual runs and usage entitlements
+- Payment terms and milestones
+- Advance payments and outstanding liabilities
+- Contract amendments and extensions
+- Renewal and termination records
+- Supporting documents and agreement attachments
+
+## 1.5 Content Financial Management
+
+Manage the financial commitments associated with content acquisition and licensing.
+
+- Total contract value management
+- Currency-wise contract valuation
+- Content-wise acquisition cost
+- Programme and episode-wise cost allocation
+- Movie and sports rights cost management
+- Payment schedule and milestone management
+- Advance and installment payment tracking
+- Payment due dates and outstanding amounts
+- Vendor and licensor payment records
+- Cost amortization and accounting allocation
+- Financial commitment and liability reporting
+- Budget versus actual acquisition cost analysis
+
+## 1.6 Content Cost Amortization Management
+
+Track and allocate acquired content costs based on the applicable amortization policy and contractual or accounting rules.
+
+- Contract-wise amortization
+- Programme-wise cost allocation
+- Episode-wise cost allocation
+- Movie-wise amortization
+- Sports rights cost allocation
+- Period-wise amortization schedules
+- Amortization based on defined accounting policies
+- Content utilization-based cost allocation, where applicable
+- Remaining unamortized content value
+- Amortization statements and financial reports
+- Cost versus revenue analysis
+
+## 1.7 Content Run & Utilization Management
+
+Monitor contractual content usage entitlements and actual utilization across broadcast and digital platforms.
+
+- Contractual run allocation
+- Programme-wise permitted runs
+- Episode-wise permitted runs
+- Movie telecast entitlements
+- Sports event and match usage entitlements
+- Scheduled content runs
+- Actual aired and utilized runs
+- Remaining available runs
+- Cancelled and missed scheduled runs
+- Platform-wise content utilization
+- Territory-wise content utilization
+- Rights utilization history
+- Contractual run violation alerts
+- Content usage and compliance reports
+
+## 1.8 Episode-wise Revenue & Content Profitability
+
+Track revenue generated from individual content assets, programmes, movies and episodes after their actual utilization or airing.
+
+- Episode-wise revenue tracking after airing
+- Programme-wise revenue allocation
+- Movie-wise revenue tracking
+- Revenue from advertisement sales associated with content
+- Digital and OTT content revenue
+- Sports event and match-wise revenue
+- Revenue allocation based on defined business rules
+- Content acquisition cost versus revenue
+- Episode-wise profitability analysis
+- Programme-wise return on investment
+- Content utilization versus revenue analysis
+- Revenue contribution and performance reporting
+
+## 1.9 Royalty & Revenue Sharing Management
+
+Manage royalty obligations and commercial revenue-sharing arrangements with content owners, producers, artists, music labels and other rights holders.
+
+- Royalty agreement management
+- Content-wise royalty calculation
+- Episode-wise royalty calculation
+- Song and music royalty management
+- Revenue-sharing agreements
+- Percentage-based royalty calculations
+- Minimum guarantee and additional royalty arrangements
+- Royalty payable tracking
+- Royalty statements and settlements
+- Payment history and outstanding royalties
+- Royalty reconciliation and reporting
+
+## 1.10 Content Distribution & Syndication Management
+
+Manage the commercial distribution, licensing and syndication of owned content to other broadcasters, television networks, OTT platforms and third-party distributors.
+
+**Content Ownership & Distribution Eligibility**
+
+- Identification of content with 100% ownership rights
+- Ownership documentation and supporting agreements
+- Identification of content available for distribution
+- Exclusive and non-exclusive distribution rights
+- Territory-wise distribution permissions
+- Language-wise distribution permissions
+- Platform-specific distribution rights
+- Identification of sublicensing permissions
+- Distribution restrictions and contractual limitations
+- Rights availability and conflict validation
+
+**Broadcaster & Distributor Management**
+
+- Broadcaster master management
+- Distributor and syndication partner master
+- OTT platform and digital distributor records
+- Domestic and international distribution partners
+- Distributor-wise content licensing history
+- Partner contact and commercial information
+- Territory and platform-wise partner mapping
+
+**Content Licensing & Distribution Contracts**
+
+- Content licensing contract creation
+- Distribution agreement preparation and approval
+- Contract release and execution records
+- Programme-wise distribution agreements
+- Movie and film licensing agreements
+- Episode-wise content licensing
+- Sports content distribution agreements
+- Territory and language-specific licensing
+- Platform and media-specific rights granted
+- Exclusive and non-exclusive licensing terms
+- Contract value and currency
+- Contract validity and expiry dates
+- Payment terms and collection schedules
+- Revenue-sharing and royalty clauses
+- Contract amendments, renewals and extensions
+- Supporting documents and signed agreement records
+
+**Content Delivery & Distribution Tracking**
+
+- Content delivery planning and scheduling
+- Programme, movie and episode delivery
+- Master file and media asset mapping
+- Content version and format details
+- Delivery dates and transaction records
+- Delivery acknowledgements
+- Technical delivery specifications
+- Content acceptance and rejection tracking
+- Distribution history and usage records
+- Territory-wise and platform-wise delivery tracking
+
+**Distribution Revenue & Financial Management**
+
+- Content-wise licensing revenue
+- Programme and episode-wise distribution revenue
+- Distributor-wise revenue
+- Broadcaster-wise revenue
+- Territory-wise revenue
+- Contract-wise revenue realization
+- Advance payments and installment tracking
+- Outstanding payments and receivables
+- Revenue-sharing calculations
+- Distribution royalty obligations
+- Licensing profitability analysis
+- Distribution revenue reports
+
+## 1.11 Rights Compliance & Expiry Management
+
+Maintain continuous visibility into contractual rights, usage restrictions and licensing obligations.
+
+- Content rights expiry alerts
+- Contract renewal notifications
+- Remaining contractual runs
+- Rights utilization monitoring
+- Territory and platform restriction validation
+- Duplicate and conflicting licensing checks
+- Unauthorized usage monitoring
+- Distribution eligibility validation
+- Contractual compliance reports
+- Rights availability dashboard
+
+## 1.12 CMS Reports & Management Dashboards
+
+Provide management with consolidated visibility into content investments, utilization, profitability and distribution performance.
+
+- Content acquisition register
+- Content ownership and rights register
+- Contract-wise financial commitments
+- Payment schedule and outstanding liability reports
+- Content cost amortization reports
+- Programme and episode-wise cost reports
+- Scheduled versus actual run reports
+- Remaining contractual runs report
+- Episode-wise revenue reports
+- Content profitability and ROI reports
+- Royalty payable and settlement reports
+- Distributor-wise licensing reports
+- Territory-wise distribution revenue reports
+- Content delivery and distribution reports
+- Rights expiry and compliance dashboard
+
+## CMS Business Objective
+
+To provide broadcasters with an integrated platform for managing the complete commercial and operational lifecycle of content, including acquisition, ownership, licensing, financial commitments, utilization, amortization, revenue realization, royalty settlements and third-party content distribution.
+
+The system enables media organizations to maximize content value, control licensing obligations, monitor content utilization and generate additional revenue through domestic and international content syndication.
