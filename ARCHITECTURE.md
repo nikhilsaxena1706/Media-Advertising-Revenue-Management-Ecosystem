@@ -281,3 +281,66 @@ Provide management with consolidated visibility into content investments, utiliz
 To provide broadcasters with an integrated platform for managing the complete commercial and operational lifecycle of content, including acquisition, ownership, licensing, financial commitments, utilization, amortization, revenue realization, royalty settlements and third-party content distribution.
 
 The system enables media organizations to maximize content value, control licensing obligations, monitor content utilization and generate additional revenue through domestic and international content syndication.
+
+# 2. Media Library & Media Asset Management (MAM)
+
+The Media Asset Management (MAM) module provides a centralized platform for storing, organizing, managing, retrieving and distributing media assets across the broadcasting and digital media ecosystem.
+
+It connects content acquired and registered through CMS with broadcasting, production, digital publishing and distribution operations.
+
+## 2.1 Media Ingestion & Registration
+
+- Ingest acquired video, audio, graphics, images and other media assets.
+- Register media files against content, programme and episode masters.
+- Generate unique media asset identification numbers.
+- Capture technical metadata, duration, format, resolution, language and file information.
+- Support manual and automated media ingestion workflows.
+
+## 2.2 Media Asset Storage & Organization
+
+- Centralized media asset repository.
+- Organize assets by content, programme, episode, category and language.
+- Manage original files, edited versions, promotional clips and derivatives.
+- Maintain storage locations and archive references.
+- Support integration with storage systems and media servers.
+
+## 2.3 Metadata & Search Management
+
+- Maintain descriptive, technical and operational metadata.
+- Search assets using title, programme, episode, keywords and asset ID.
+- Maintain tagging and categorization.
+- Enable quick retrieval of media assets by authorized users.
+
+## 2.4 Media Workflow & Approval
+
+- Manage media review and approval processes.
+- Track editing, quality control and version history.
+- Maintain approved and rejected asset status.
+- Control access based on user roles and permissions.
+
+## 2.5 Content Rights & Usage Integration
+
+- Retrieve content rights and licensing information from CMS.
+- Validate media usage against applicable rights and restrictions.
+- Identify rights expiry and usage limitations.
+- Maintain linkage between media assets and their parent content records.
+
+## 2.6 Media Distribution & Integration
+
+- Make approved media assets available to broadcasting and playout systems.
+- Support content delivery to digital platforms, OTT and distribution partners.
+- Manage media exports and delivery records.
+- Integrate with external media processing and storage platforms.
+
+## 2.7 MAM Reports & Monitoring
+
+- Media asset inventory reports.
+- Storage utilization reports.
+- Content ingestion and processing status.
+- Media approval and rejection reports.
+- Asset usage and distribution reports.
+- Media archive and retrieval reports.
+
+### MAM Business Objective
+
+To provide broadcasters and media organizations with a centralized media asset repository that ensures efficient storage, retrieval, version control, rights-aware usage and distribution of media content across multiple platforms.
