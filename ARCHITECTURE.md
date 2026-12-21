@@ -712,3 +712,102 @@ The platform enables outdoor media owners, advertising agencies and media organi
 To provide outdoor advertising businesses with a dedicated enterprise platform for managing physical advertising assets, digital screens, inventory, campaign bookings, scheduling, execution, billing and revenue management.
 
 The solution improves inventory utilization, campaign execution visibility, operational control and advertising revenue realization across outdoor and digital out-of-home advertising networks.
+
+# 6. Radio Broadcasting & Radio Advertising Management System
+
+The Radio Broadcasting & Radio Advertising Management System provides an integrated enterprise platform for managing radio station operations, advertising sales, commercial scheduling, programme management, transmission monitoring, billing and revenue management.
+
+The solution connects radio sales, programming, traffic, broadcast operations and finance through a centralized business management platform.
+
+## 6.1 Advertiser & Agency Management
+
+- Maintain advertiser and advertising agency masters.
+- Manage client profiles, contacts and commercial information.
+- Configure agency commissions and commercial terms.
+- Define credit limits and payment conditions.
+- Maintain advertiser-wise and agency-wise business history.
+
+## 6.2 Radio Advertising Sales & Booking
+
+- Create advertising proposals and commercial quotations.
+- Manage campaign bookings and advertising orders.
+- Configure station-wise and time-band-wise advertising rates.
+- Manage spot bookings, sponsorships and special advertising packages.
+- Configure discounts, commissions and commercial conditions.
+- Manage campaign budgets and booking confirmations.
+- Track order amendments and cancellations.
+
+## 6.3 Advertising Inventory Management
+
+- Manage available commercial inventory across radio stations.
+- Define advertising slots and commercial break durations.
+- Configure time-band-wise advertising inventory.
+- Monitor booked, available and utilized inventory.
+- Manage premium time slots and special commercial placements.
+- Identify booking conflicts and overbooking situations.
+
+## 6.4 Programme & Schedule Management
+
+- Maintain radio programme masters and programme categories.
+- Manage programme schedules and broadcast timings.
+- Schedule live shows, recorded programmes, music and other content.
+- Configure programme durations and transmission sequences.
+- Manage programme changes and schedule revisions.
+- Coordinate programming schedules with commercial requirements.
+
+## 6.5 Radio Traffic & Commercial Scheduling
+
+- Generate daily commercial transmission schedules.
+- Allocate advertisements to appropriate time slots.
+- Manage commercial break positions and scheduling priorities.
+- Validate advertisements against confirmed bookings.
+- Coordinate commercial schedules with programme schedules.
+- Generate daily transmission playlists.
+- Manage scheduling exceptions and changes.
+
+## 6.6 Radio Transmission & As-Run Management
+
+- Integrate with supported radio automation and playout systems.
+- Transfer approved transmission schedules.
+- Capture actual commercial transmission information.
+- Import transmission logs and as-run reports.
+- Compare planned schedules against actual transmission.
+- Identify missed or incorrectly transmitted advertisements.
+- Generate campaign delivery and transmission reports.
+
+## 6.7 Advertisement Billing & Invoicing
+
+- Generate billing based on actual advertisement transmission.
+- Calculate charges using agreed commercial rates.
+- Apply discounts, agency commissions and applicable taxes.
+- Generate advertiser-wise and agency-wise invoices.
+- Manage credit notes and billing adjustments.
+- Track outstanding receivables and payment collections.
+- Generate billing reconciliation reports.
+
+## 6.8 Revenue & Financial Management
+
+- Monitor station-wise advertising revenue.
+- Track advertiser-wise and agency-wise revenue.
+- Analyse booked revenue against actual billing.
+- Monitor commercial inventory utilization.
+- Track outstanding payments and collections.
+- Generate revenue forecasts and financial summaries.
+- Support integration with accounting and ERP systems.
+
+## 6.9 Radio Reports & Management Dashboards
+
+- Station-wise advertising sales reports.
+- Advertiser-wise and agency-wise revenue reports.
+- Programme-wise and time-band-wise revenue reports.
+- Commercial inventory utilization reports.
+- Scheduled versus actual transmission reports.
+- Campaign delivery reports.
+- Billing and outstanding receivables reports.
+- Revenue analysis and management dashboards.
+
+### Radio Broadcasting Business Objective
+
+To provide radio broadcasters with an integrated enterprise platform for managing advertising sales, programme scheduling, commercial traffic, transmission, billing and revenue management.
+
+The solution improves advertising inventory utilization, operational coordination, transmission transparency and financial control across radio broadcasting operations.
