@@ -601,3 +601,114 @@ It provides connectivity between commercial, operational, financial and media wo
 To establish a connected enterprise technology ecosystem in which GEN21 exchanges information with financial, advertising, broadcasting, media and digital platforms.
 
 The integration framework helps media organizations reduce manual data entry, improve information accuracy, streamline business operations and maintain centralized visibility across connected systems.
+
+# 5. OOH & DOOH Advertising Management System
+
+The OOH & DOOH Advertising Management System is a dedicated enterprise solution designed to manage outdoor and digital out-of-home advertising operations.
+
+The platform enables outdoor media owners, advertising agencies and media organizations to manage advertising locations, physical assets, digital screens, inventory, campaign bookings, scheduling, execution, billing and revenue management through a centralized system.
+
+## 5.1 Media Owner & Client Management
+
+- Maintain advertiser and advertising agency masters.
+- Manage media owners and business partners.
+- Maintain client contacts and commercial information.
+- Configure agency commissions and commercial terms.
+- Manage customer contracts and payment conditions.
+- Track client-wise business transactions.
+
+## 5.2 Location & Media Asset Management
+
+- Maintain city-wise and location-wise advertising assets.
+- Register billboards, hoardings, kiosks, transit media and digital screens.
+- Maintain unique identification for each advertising asset.
+- Capture location details, dimensions and media specifications.
+- Categorize assets based on media type and advertising format.
+- Maintain ownership, operational status and availability information.
+- Support location-based inventory searches.
+
+## 5.3 Advertising Inventory Management
+
+- Maintain available advertising sites and digital screens.
+- Configure inventory by location, size, format and media type.
+- Manage advertising slots and display durations.
+- Define availability periods and booking conditions.
+- Monitor booked, available and utilized inventory.
+- Identify booking conflicts and overlapping campaigns.
+- Manage inventory utilization and availability reports.
+
+## 5.4 Advertising Sales & Campaign Booking
+
+- Create advertising proposals and commercial quotations.
+- Manage campaign bookings and insertion orders.
+- Configure location-wise and asset-wise advertising rates.
+- Manage campaign duration, start dates and end dates.
+- Support multi-location and multi-city campaign bookings.
+- Configure discounts, packages and commercial agreements.
+- Track booking confirmations and amendments.
+
+## 5.5 Campaign Planning & Scheduling
+
+- Plan campaigns across selected advertising locations.
+- Allocate advertising creatives to physical and digital assets.
+- Configure display schedules for digital screens.
+- Manage campaign start and end dates.
+- Define frequency and display duration.
+- Coordinate campaign execution across multiple locations.
+- Monitor campaign scheduling and execution status.
+
+## 5.6 Creative & Advertisement Management
+
+- Manage advertiser creatives and advertising materials.
+- Maintain artwork, images, videos and other supported formats.
+- Associate creatives with campaigns and advertising assets.
+- Manage creative approval and revision processes.
+- Maintain creative validity and campaign associations.
+- Track creative deployment and replacement.
+
+## 5.7 Campaign Execution & Monitoring
+
+- Monitor campaign execution across advertising locations.
+- Track installation and display status for physical advertising assets.
+- Monitor digital screen display execution where supported.
+- Maintain campaign execution records and supporting evidence.
+- Track pending, active and completed campaigns.
+- Identify campaign execution exceptions.
+- Generate campaign delivery and execution reports.
+
+## 5.8 Advertisement Billing & Invoicing
+
+- Generate billing based on campaign bookings and agreed commercial terms.
+- Calculate charges based on locations, assets and campaign duration.
+- Apply discounts, commissions and applicable taxes.
+- Generate advertiser-wise and agency-wise invoices.
+- Manage credit notes and billing adjustments.
+- Track outstanding payments and collections.
+- Generate billing and receivables reports.
+
+## 5.9 Revenue & Financial Management
+
+- Monitor location-wise and asset-wise advertising revenue.
+- Track advertiser-wise and agency-wise revenue.
+- Analyse booked revenue against actual billing.
+- Monitor inventory utilization and revenue performance.
+- Track outstanding payments and collections.
+- Generate financial summaries and revenue reports.
+- Support integration with accounting and ERP systems.
+
+## 5.10 Management Reports & Business Intelligence
+
+- Location-wise advertising inventory reports.
+- Media asset availability and utilization reports.
+- City-wise and region-wise revenue reports.
+- Advertiser-wise and agency-wise sales reports.
+- Campaign booking and execution reports.
+- Digital screen utilization reports.
+- Billing and outstanding payment reports.
+- Campaign performance and revenue dashboards.
+
+### OOH & DOOH Business Objective
+
+To provide outdoor advertising businesses with a dedicated enterprise platform for managing physical advertising assets, digital screens, inventory, campaign bookings, scheduling, execution, billing and revenue management.
+
+The solution improves inventory utilization, campaign execution visibility, operational control and advertising revenue realization across outdoor and digital out-of-home advertising networks.
