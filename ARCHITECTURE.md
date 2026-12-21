@@ -344,3 +344,164 @@ It connects content acquired and registered through CMS with broadcasting, produ
 ### MAM Business Objective
 
 To provide broadcasters and media organizations with a centralized media asset repository that ensures efficient storage, retrieval, version control, rights-aware usage and distribution of media content across multiple platforms.
+
+# 3. Multi-Platform Advertising & Revenue Management System
+
+The Multi-Platform Advertising & Revenue Management System provides an integrated enterprise platform for managing advertising sales, campaign planning, inventory, scheduling, delivery, billing and revenue realization across traditional television and digital media platforms.
+
+The platform enables broadcasters, media houses, publishers and media networks to manage advertising business through a centralized commercial and operational framework.
+
+Supported advertising platforms include:
+
+- Television Broadcasting
+- Digital Advertising – Websites and Mobile Applications
+- Social Media Advertising
+- Connected TV (CTV)
+- Free Ad-Supported Streaming Television (FAST TV)
+- Over-the-Top (OTT) Advertising
+
+## 3.1 Advertiser & Agency Management
+
+- Centralized advertiser and advertising agency masters.
+- Manage client profiles, contacts and commercial information.
+- Configure agency commission structures.
+- Define credit limits, payment terms and commercial conditions.
+- Maintain advertiser-wise and agency-wise business history.
+- Manage clients operating across multiple advertising platforms.
+
+## 3.2 Multi-Platform Advertising Sales & Order Management
+
+- Create advertising proposals, quotations and commercial plans.
+- Manage campaign bookings and insertion orders.
+- Configure platform-wise advertising rates and commercial packages.
+- Manage sponsorships, branded content and integrated advertising deals.
+- Configure discounts, commissions and special commercial terms.
+- Manage campaign budgets and revenue commitments.
+- Track booking confirmations, amendments and cancellations.
+- Consolidate advertising orders across TV, Digital, Social, CTV, FAST TV and OTT.
+
+## 3.3 Advertising Inventory Management
+
+- Manage advertising inventory across multiple media platforms.
+- Define available commercial inventory by channel, programme, time band and platform.
+- Manage television commercial break durations and spot positions.
+- Manage digital advertising placements and available impressions.
+- Manage video advertising inventory across CTV, OTT and FAST TV.
+- Manage social media campaign inventory and placement opportunities.
+- Monitor booked, available and utilized inventory.
+- Identify inventory conflicts and overbooking situations.
+
+## 3.4 Television Advertising & Traffic Management
+
+- Manage television advertising bookings and campaign orders.
+- Configure channel-wise and programme-wise advertising rates.
+- Generate daily commercial transmission schedules.
+- Allocate advertisements to appropriate breaks and time slots.
+- Manage commercial break positions and scheduling priorities.
+- Coordinate commercial schedules with programme schedules.
+- Generate transmission playlists and traffic instructions.
+- Capture actual transmission logs and as-run information.
+- Reconcile scheduled advertisements against actual transmission.
+
+## 3.5 Digital Advertising Management
+
+- Manage digital advertising campaigns across websites and mobile applications.
+- Configure campaign budgets, targeting and delivery requirements.
+- Manage advertising placements, formats and inventory.
+- Integrate with ad servers and advertising platforms.
+- Manage display, video and other supported digital advertising formats.
+- Track impressions, clicks, views and campaign delivery.
+- Monitor campaign pacing and performance.
+- Reconcile campaign commitments against actual delivery.
+- Generate advertiser-wise digital campaign reports.
+
+## 3.6 Social Media Advertising Management
+
+- Manage advertising campaigns across supported social media platforms.
+- Maintain campaign and advertiser information.
+- Configure campaign budgets, schedules and commercial terms.
+- Manage creative assets and campaign approvals.
+- Track impressions, reach, engagement, views and clicks.
+- Monitor campaign performance across different social platforms.
+- Consolidate social media advertising delivery and revenue information.
+- Generate platform-wise and advertiser-wise performance reports.
+
+## 3.7 Connected TV (CTV) Advertising Management
+
+- Manage advertising campaigns across Connected TV environments.
+- Manage CTV advertising inventory and commercial opportunities.
+- Configure video advertising campaigns and delivery requirements.
+- Support integration with relevant CTV advertising and ad-serving platforms.
+- Monitor impressions, video views and campaign delivery.
+- Track advertiser commitments and campaign performance.
+- Generate CTV inventory utilization and revenue reports.
+
+## 3.8 FAST TV Advertising Management
+
+- Manage advertising opportunities across Free Ad-Supported Streaming Television channels.
+- Manage FAST channel-wise advertising inventory.
+- Configure advertising campaigns and commercial agreements.
+- Manage video advertising opportunities and break allocations.
+- Integrate with relevant FAST distribution and ad-insertion platforms.
+- Track campaign delivery and advertising impressions.
+- Monitor channel-wise advertising revenue and inventory utilization.
+- Generate FAST TV campaign and revenue reports.
+
+## 3.9 OTT Advertising Management
+
+- Manage advertising campaigns across OTT and streaming platforms.
+- Configure advertising inventory and campaign requirements.
+- Manage video advertising formats and placements.
+- Support integration with relevant OTT advertising and ad-serving platforms.
+- Track campaign impressions, views and delivery.
+- Monitor advertising performance and revenue.
+- Generate platform-wise and advertiser-wise reports.
+
+## 3.10 Campaign Delivery & Performance Management
+
+- Monitor advertising campaign delivery across multiple platforms.
+- Track booked, scheduled, delivered and pending campaign commitments.
+- Consolidate campaign performance information.
+- Identify under-delivery and over-delivery.
+- Monitor campaign budgets and utilization.
+- Generate campaign completion and delivery statements.
+- Support cross-platform campaign performance analysis.
+
+## 3.11 Advertisement Billing & Invoicing
+
+- Generate billing based on agreed commercial terms and campaign delivery.
+- Calculate charges using applicable platform-wise rates.
+- Apply discounts, commissions and applicable taxes.
+- Generate advertiser-wise and agency-wise invoices.
+- Manage credit notes, debit notes and billing adjustments.
+- Track outstanding receivables and payment collections.
+- Support consolidated billing for multi-platform advertising campaigns.
+
+## 3.12 Revenue Management & Financial Integration
+
+- Monitor revenue across TV, Digital, Social Media, CTV, FAST TV and OTT.
+- Track booked revenue against actual delivery and billing.
+- Analyse advertiser-wise, agency-wise and platform-wise revenue.
+- Monitor outstanding payments and collections.
+- Generate revenue forecasts and financial summaries.
+- Integrate with accounting and ERP platforms.
+- Provide consolidated financial visibility across advertising businesses.
+
+## 3.13 Management Reports & Business Intelligence
+
+- Platform-wise advertising sales and revenue reports.
+- Advertiser-wise and agency-wise revenue reports.
+- Campaign booking and delivery reports.
+- Advertising inventory utilization reports.
+- Scheduled versus actual television transmission reports.
+- Digital and social media campaign performance reports.
+- CTV, FAST TV and OTT advertising revenue reports.
+- Billing, receivables and collection reports.
+- Cross-platform campaign performance dashboards.
+- Revenue forecasting and management dashboards.
+
+### Multi-Platform Advertising Business Objective
+
+To provide media organizations with a unified enterprise platform for managing advertising sales, campaign planning, inventory, scheduling, delivery, billing and revenue realization across traditional broadcasting and digital media ecosystems.
+
+The platform enables organizations to manage advertising business across TV, Digital, Social Media, CTV, FAST TV and OTT while improving operational efficiency, inventory utilization, campaign transparency and overall advertising revenue.
