@@ -1315,3 +1315,46 @@ AI capabilities can be integrated across CMS, MAM, BMS, Radio, Digital Advertisi
 To transform GEN21 into an AI-enabled media enterprise platform that helps organizations improve content utilization, advertising sales, rate card decisions, inventory optimization, campaign performance and revenue realization.
 
 By combining enterprise business data with predictive analytics and intelligent recommendations, GEN21 can help media organizations move from traditional operational management towards data-driven and intelligent business decision-making.
+
+
+# GEN21 – Unified Media Enterprise Architecture
+
+```mermaid
+flowchart TB
+    A["GEN21 AI Intelligence Layer<br/>Predictive Analytics | Recommendations | Automation"]
+
+    A --> B["Content Intelligence"]
+    A --> C["Advertising Intelligence"]
+    A --> D["Rate Card Intelligence"]
+    A --> E["Inventory Optimization"]
+    A --> F["Campaign Optimization"]
+    A --> G["Revenue Forecasting"]
+
+    B --> H["GEN21 Enterprise Products"]
+    C --> H
+    D --> H
+    E --> H
+    F --> H
+    G --> H
+
+    H --> I["CMS"]
+    H --> J["MAM"]
+    H --> K["Multi-Platform Advertising & Revenue"]
+    H --> L["Radio Management"]
+    H --> M["OTT & Streaming"]
+    H --> N["FAST TV"]
+    H --> O["Digital Publishing"]
+    H --> P["OOH & DOOH"]
+
+    I --> Q["Connected Business Data"]
+    J --> Q
+    K --> Q
+    L --> Q
+    M --> Q
+    N --> Q
+    O --> Q
+    P --> Q
+
+    Q --> R["Historical Transactions | Content | Rights | Rate Cards | Inventory | Campaigns | Financial Records"]
+```
+
