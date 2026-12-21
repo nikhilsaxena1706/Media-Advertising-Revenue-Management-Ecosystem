@@ -1327,7 +1327,7 @@ flowchart TB
     A --> C["Advertising Intelligence"]
     A --> D["Rate Card Intelligence"]
     A --> E["Inventory Optimization"]
-    A --> F["Campaign Optimization"]
+    A --> F["Deal/Combo Deal Optimization"]
     A --> G["Revenue Forecasting"]
 
     B --> H["GEN21 Enterprise Products"]
@@ -1355,6 +1355,6 @@ flowchart TB
     O --> Q
     P --> Q
 
-    Q --> R["Historical Transactions | Content | Rights | Rate Cards | Inventory | Campaigns | Financial Records"]
+    Q --> R["Historical Transactions | Content | Rights | Rate Cards | Inventory | Deals | Financial Records"]
 ```
 
