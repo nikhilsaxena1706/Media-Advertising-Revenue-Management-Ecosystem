@@ -1358,3 +1358,9 @@ flowchart TB
     Q --> R["Historical Transactions | Content | Rights | Rate Cards | Inventory | Deals | Financial Records"]
 ```
 
+## 12. GEN21 – Integrated Media Asset, Content Rights, Broadcast Scheduling & Playout Workflow
+
+```mermaid
+flowchart TB
+...
+```
